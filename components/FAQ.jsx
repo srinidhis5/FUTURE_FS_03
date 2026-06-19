@@ -6,7 +6,7 @@ import { ChevronDown } from "lucide-react";
 const questions = [
   {
     q: "How early should I order a custom made cake?",
-    a: "For simple fresh cream cakes, one day of notice is helpful. For theme cakes, tyre cakes, and detailed custom made designs, please order two to four days earlier so the finish is clean."
+    a: "For simple fresh cream cakes, one day of notice is helpful. For theme cakes, multi-tiered cakes, and detailed custom made designs, please order two to four days earlier so the finish is clean."
   },
   {
     q: "Do you offer home delivery?",
@@ -14,7 +14,7 @@ const questions = [
   },
   {
     q: "Can I request custom made designs?",
-    a: "Yes. The shop makes custom made cakes, theme cakes, tyre cakes, and fresh cream cakes for birthdays and other occasions."
+    a: "Yes. The shop makes custom made cakes, theme cakes, multi-tiered cakes, and fresh cream cakes for birthdays and other occasions."
   },
   {
     q: "Do you make fully custom made cakes?",
