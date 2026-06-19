@@ -57,7 +57,7 @@ export default function Navbar() {
         </Link>
 
         <button
-          className="grid h-11 w-11 place-items-center rounded-full border border-rose/25 bg-ivory text-chocolate lg:hidden"
+          className="grid h-11 w-11 place-items-center rounded-full border border-ivory/40 bg-chocolate text-ivory shadow-glow lg:hidden"
           onClick={() => setOpen(true)}
           aria-label="Open menu"
         >
@@ -68,13 +68,13 @@ export default function Navbar() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-50 bg-chocolate/50 backdrop-blur-sm lg:hidden"
+            className="fixed inset-0 z-50 bg-chocolate/70 backdrop-blur-md lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
             <motion.div
-              className="ml-auto flex h-full w-[82%] max-w-sm flex-col bg-ivory p-6 shadow-soft"
+              className="ml-auto flex h-full w-[82%] max-w-sm flex-col bg-ivory p-6 shadow-soft ring-1 ring-rose/20"
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
@@ -96,7 +96,7 @@ export default function Navbar() {
                     key={link.href}
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="rounded-full border border-rose/15 px-5 py-4 font-extrabold text-cocoa"
+                    className="rounded-full border border-rose/25 bg-cream px-5 py-4 font-extrabold text-cocoa shadow-soft"
                   >
                     {link.label}
                   </Link>
