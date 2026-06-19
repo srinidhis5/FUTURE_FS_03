@@ -5,7 +5,7 @@ import { Clock, Heart, Leaf, Palette, Sparkles, WalletCards } from "lucide-react
 
 const features = [
   { title: "Fresh Ingredients", icon: Leaf, text: "Soft sponges, fresh cream, real chocolate, and carefully chosen toppings." },
-  { title: "Custom Designs", icon: Palette, text: "Theme cakes, tyre cakes, names, colors, and special messages shaped around your event." },
+  { title: "Custom Made Designs", icon: Palette, text: "Theme cakes, tyre cakes, names, colors, and special messages shaped around your event." },
   { title: "On-Time Delivery", icon: Clock, text: "Chennai-only home delivery planned around the date and time your celebration needs." },
   { title: "Desserts & Snacks", icon: Sparkles, text: "Brownies, jar cakes, thick shakes, mocktails, sandwiches, waffles, and party add-ons." },
   { title: "Affordable", icon: WalletCards, text: "Boutique finishing with practical pricing for family birthdays and small gatherings." },

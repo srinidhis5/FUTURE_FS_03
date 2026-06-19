@@ -24,11 +24,11 @@ export const metadata = {
     template: "%s | DKS DOLCI"
   },
   description:
-    "DKS DOLCI is a Chennai boutique cake shop for handcrafted cakes, custom orders, brownies, waffles, snacks, party items, and home delivery.",
+    "DKS DOLCI is a Chennai boutique cake shop for handcrafted cakes, custom made orders, brownies, waffles, snacks, party items, and home delivery.",
   openGraph: {
     title: "DKS DOLCI",
     description:
-      "Handcrafted cakes, custom designs, fresh desserts, and celebration extras delivered across Chennai.",
+      "Handcrafted cakes, custom made designs, fresh desserts, and celebration extras delivered across Chennai.",
     images: ["https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&h=630&q=90"],
     type: "website"
   },

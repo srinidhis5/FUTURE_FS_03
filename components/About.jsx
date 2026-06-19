@@ -39,7 +39,7 @@ export default function About() {
             celebrations. Every item is made to feel warm, fresh, and celebration-ready.
           </p>
           <p className="mt-4 text-lg leading-8 text-cocoa">
-            From fresh cream cakes and custom theme designs to brownies, lava cake, waffles, sandwiches, burgers,
+            From fresh cream cakes and custom made theme designs to brownies, lava cake, waffles, sandwiches, burgers,
             fries, nuggets, rolls, cupcakes, chocolates, ice cream, snow spray, party poppers, and sprinkler candles,
             the shop is built for complete celebrations across Chennai.
           </p>

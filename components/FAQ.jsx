@@ -5,19 +5,19 @@ import { ChevronDown } from "lucide-react";
 
 const questions = [
   {
-    q: "How early should I order a custom cake?",
-    a: "For simple fresh cream cakes, one day of notice is helpful. For theme cakes, tyre cakes, and detailed custom designs, please order two to four days earlier so the finish is clean."
+    q: "How early should I order a custom made cake?",
+    a: "For simple fresh cream cakes, one day of notice is helpful. For theme cakes, tyre cakes, and detailed custom made designs, please order two to four days earlier so the finish is clean."
   },
   {
     q: "Do you offer home delivery?",
     a: "Yes. DKS DOLCI offers home delivery within Chennai only. Delivery to other cities or states is not available right now."
   },
   {
-    q: "Can I request custom designs?",
-    a: "Yes. The shop makes customised cakes, theme cakes, tyre cakes, and fresh cream cakes for birthdays and other occasions."
+    q: "Can I request custom made designs?",
+    a: "Yes. The shop makes custom made cakes, theme cakes, tyre cakes, and fresh cream cakes for birthdays and other occasions."
   },
   {
-    q: "Do you make fully customised cakes?",
+    q: "Do you make fully custom made cakes?",
     a: "Yes. You can share the theme, occasion, special message, servings, flavor, and a reference idea when you call or message the shop."
   },
   {
@@ -46,7 +46,7 @@ export default function FAQ() {
           <p className="eyebrow">FAQ</p>
           <h2 className="mt-3 font-display text-4xl font-bold text-chocolate md:text-5xl">Before you order.</h2>
           <p className="mt-5 leading-8 text-cocoa">
-            Clear answers for delivery, menu prices, custom cakes, snacks, desserts, and timing.
+            Clear answers for delivery, menu prices, custom made cakes, snacks, desserts, and timing.
           </p>
         </div>
         <div className="grid gap-3">

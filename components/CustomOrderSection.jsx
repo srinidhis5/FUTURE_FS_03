@@ -10,7 +10,7 @@ export default function CustomOrderSection() {
             <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-ivory/18 px-4 py-2 text-sm font-black">
               <CalendarCheck size={18} /> Choose, call, confirm
             </div>
-            <h2 className="font-display text-4xl font-bold md:text-5xl">Need a custom birthday or theme cake?</h2>
+            <h2 className="font-display text-4xl font-bold md:text-5xl">Need a custom made birthday or theme cake?</h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-ivory/88">
               Share the occasion, flavor, servings, message, and any reference idea directly with the shop. The team
               will confirm availability, price, and Chennai delivery or pickup details.

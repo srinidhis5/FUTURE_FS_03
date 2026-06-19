@@ -12,7 +12,7 @@ export default function OrderPage() {
           <h1 className="mt-3 font-display text-5xl font-bold text-chocolate md:text-6xl">Design your cake.</h1>
           <p className="mt-5 text-lg leading-8 text-cocoa">
             Choose from fresh cream cakes, chocolate flavours, cheesecakes, brownies, waffles, drinks, snacks, and
-            custom celebration cakes. For orders and price confirmation, call or message the shop directly.
+            custom made celebration cakes. For orders and price confirmation, call or message the shop directly.
           </p>
           <div className="mt-6 rounded-3xl bg-cream p-6 text-cocoa">
             <p className="font-black text-chocolate">Delivery area</p>

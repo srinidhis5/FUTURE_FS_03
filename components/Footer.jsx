@@ -17,7 +17,7 @@ export default function Footer() {
             <Link className="relative z-20 transition hover:text-blush" href="/">Home</Link>
             <Link className="relative z-20 transition hover:text-blush" href="/menu">Menu</Link>
             <Link className="relative z-20 transition hover:text-blush" href="/order">Order Now</Link>
-            <Link className="relative z-20 transition hover:text-blush" href="/#about">About</Link>
+            <Link className="relative z-20 transition hover:text-blush" href="/#about">About Us</Link>
           </div>
         </div>
 

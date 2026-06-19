@@ -8,13 +8,13 @@ const slides = [
   {
     tag: "Handcrafted with Love",
     heading: "Cakes That Make Every Moment Sweeter",
-    sub: "Custom designs, fresh ingredients, delivered to your door",
+    sub: "Custom Made designs, fresh ingredients, delivered to your door",
     cta: "Order Now",
     href: "/order",
     bg: "linear-gradient(135deg, rgba(255, 240, 243, 0.78), rgba(255, 228, 204, 0.72))"
   },
   {
-    tag: "Custom Orders Welcome",
+    tag: "Custom Made Orders Welcome",
     heading: "Your Dream Cake, Exactly as You Imagined",
     sub: "Tell us your vision - we'll bake it to perfection",
     cta: "Design Your Cake",
@@ -45,7 +45,7 @@ export default function Hero() {
   useEffect(() => {
     const timer = window.setInterval(() => {
       setActive((current) => (current + 1) % slides.length);
-    }, 4000);
+    }, 7000);
     return () => window.clearInterval(timer);
   }, []);
 
